@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dobydragon.github.io/elsewedy-sawa-portfolio/sitemap.xml

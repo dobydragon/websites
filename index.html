@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Abdullah Rafat — Websites</title>
+<meta name="description" content="Every demo site in one place: Sawa, Zad HR, Aman, Tweety, Borsa Halal, Viale Residence and MRS Developments." />
+<meta name="author" content="Abdullah Rafat Sayed Mohammed" />
+<link rel="canonical" href="https://dobydragon.github.io/websites/" />
+<meta name="theme-color" content="#6d5efc" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Abdullah Rafat — Websites" />
+<meta property="og:description" content="Every demo site in one place: Sawa, Zad HR, Aman, Tweety, Borsa Halal, Viale Residence and MRS Developments." />
+<meta property="og:url" content="https://dobydragon.github.io/websites/" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+
+<style>
+:root{
+  --violet:#6d5efc; --violet-400:#8f83ff; --cyan:#22d3ee;
+  --ink:#f5f6ff; --text:#e7e9f5; --text-2:#b9bfda; --text-3:#8a90b3;
+  --bg:#0a0b16; --bg-2:#0f1122; --surface:#141733; --surface-2:#1b1f42;
+  --border:#262a52; --border-strong:#343a6e;
+  --grad-brand:linear-gradient(135deg,#6d5efc 0%,#8f5cff 45%,#22d3ee 130%);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  line-height:1.6; -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(900px 500px at 12% -10%, rgba(109,94,252,.22), transparent 60%),
+    radial-gradient(700px 420px at 88% 0%, rgba(34,211,238,.14), transparent 60%);
+}
+a{color:inherit; text-decoration:none}
+.wrap{max-width:1120px; margin:0 auto; padding:0 24px}
+
+/* ---------- header ---------- */
+.top{padding:56px 0 8px}
+.eyebrow{
+  display:inline-flex; align-items:center; gap:8px;
+  font-size:.78rem; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--text-3); font-weight:600;
+}
+.eyebrow .dot{width:7px; height:7px; border-radius:50%; background:var(--cyan); box-shadow:0 0 12px var(--cyan)}
+h1{
+  font-family:'Sora',sans-serif; font-weight:800; letter-spacing:-.02em;
+  font-size:clamp(2rem,5vw,3.1rem); line-height:1.1; margin:14px 0 12px;
+}
+h1 .grad{
+  background:var(--grad-brand); -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.lede{max-width:62ch; color:var(--text-2); font-size:1.02rem; margin:0}
+.back{
+  display:inline-flex; align-items:center; gap:8px; margin-top:22px;
+  font-size:.9rem; font-weight:600; color:var(--violet-400);
+  border:1px solid var(--border); border-radius:999px; padding:8px 16px;
+  transition:border-color .2s, color .2s, background .2s;
+}
+.back:hover{border-color:var(--border-strong); color:var(--ink); background:var(--surface)}
+
+/* ---------- grid ---------- */
+.grid{
+  display:grid; gap:18px; padding:38px 0 20px;
+  grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+}
+.card{
+  position:relative; display:flex; flex-direction:column; gap:10px;
+  padding:22px; border-radius:16px;
+  background:linear-gradient(180deg,var(--surface) 0%,var(--bg-2) 100%);
+  border:1px solid var(--border);
+  transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.card:hover{
+  transform:translateY(-3px); border-color:var(--border-strong);
+  box-shadow:0 18px 40px -22px rgba(109,94,252,.55);
+}
+.card:focus-visible{outline:2px solid var(--violet-400); outline-offset:3px}
+.card h2{
+  font-family:'Sora',sans-serif; font-size:1.14rem; font-weight:700;
+  margin:0; letter-spacing:-.01em; color:var(--ink);
+}
+.card .ar{
+  font-family:'IBM Plex Sans Arabic',sans-serif; font-size:.92rem;
+  color:var(--text-3); direction:rtl; unicode-bidi:isolate;
+}
+.card p{margin:0; color:var(--text-2); font-size:.93rem}
+.tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:2px}
+.tag{
+  font-size:.72rem; font-weight:600; letter-spacing:.02em;
+  color:var(--text-3); border:1px solid var(--border);
+  border-radius:999px; padding:3px 9px;
+}
+.open{
+  margin-top:auto; padding-top:14px; display:inline-flex; align-items:center; gap:7px;
+  font-size:.88rem; font-weight:600; color:var(--violet-400);
+}
+.card:hover .open{color:var(--cyan)}
+.open svg{transition:transform .18s ease}
+.card:hover .open svg{transform:translateX(3px)}
+
+/* ---------- footer ---------- */
+footer{
+  margin-top:36px; padding:26px 0 44px; border-top:1px solid var(--border);
+  display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between;
+  color:var(--text-3); font-size:.85rem;
+}
+footer a{color:var(--text-2)}
+footer a:hover{color:var(--ink)}
+@media (max-width:520px){ .top{padding-top:36px} }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="top">
+    <span class="eyebrow"><span class="dot"></span> Abdullah Rafat · demo sites</span>
+    <h1>Everything I've built,<br /><span class="grad">open in one click.</span></h1>
+    <p class="lede">Each project has its own full case-study site — the problem, the screens, the build. Pick one below.</p>
+    <a class="back" href="https://dobydragon.github.io/abdullah-portfolio/">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+      Back to portfolio
+    </a>
+  </header>
+
+  <section class="grid" aria-label="Sites">
+
+    <a class="card" href="./elsewedy-sawa-portfolio/">
+      <h2>Sawa — El Sewedy In Sawa</h2>
+      <p>Employee HR &amp; attendance app for El Sewedy Industries: attendance, leave, payroll, profile.</p>
+      <div class="tags"><span class="tag">Flutter</span><span class="tag">EN / AR</span></div>
+      <span class="open">Open site
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </span>
+    </a>
+
+    <a class="card" href="./zad-hr-portfolio/">
+      <h2>Zad HR</h2>
+      <p>Bilingual, multi-tenant HR platform: attendance, leaves, payroll, loans and complaints.</p>
+      <div class="tags"><span class="tag">Flutter + Odoo</span><span class="tag">EN / AR</span></div>
+      <span class="open">Open site
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </span>
+    </a>
+
+    <a class="card" href="./aman-portfolio/">
+      <h2>Aman</h2>
+      <p>Multilingual community and support platform for refugees and newcomers.</p>
+      <div class="tags"><span class="tag">Flutter + Firebase</span><span class="tag">Multilingual</span></div>
+      <span class="open">Open site
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </span>
+    </a>
+
+    <a class="card" href="./tweety-portfolio/">
+      <h2>Tweety</h2>
+      <p>Real-time social networking app built with Flutter and Firebase.</p>
+      <div class="tags"><span class="tag">Flutter + Firebase</span><span class="tag">Real-time</span></div>
+      <span class="open">Open site
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </span>
+    </a>
+
+
+    <a class="card" href="./borsa-halal/">
+      <h2>Borsa Halal</h2>
+      <span class="ar">مركز البورصة الحلال</span>
+      <p>Arabic educational site on investing and trading within Sharia guidelines, with a reference log.</p>
+      <div class="tags"><span class="tag">Arabic</span><span class="tag">Static site</span></div>
+      <span class="open">Open site
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </span>
+    </a>
+
+    <a class="card" href="./viale-home/">
+      <h2>Viàle Residence</h2>
+      <span class="ar">ڤيالي ريزيدنس · الحافظ جروب</span>
+      <p>The compound and its residences — Italian-style vision, amenities, interiors.</p>
+      <div class="tags"><span class="tag">Arabic</span><span class="tag">3D</span></div>
+      <span class="open">Open site
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </span>
+    </a>
+
+
+    <a class="card" href="./mrs-developments/">
+      <h2>MRS Developments</h2>
+      <p>Concept website: Viale unit explorer, projects and floor plans.</p>
+      <div class="tags"><span class="tag">React</span><span class="tag">EN / AR</span></div>
+      <span class="open">Open site
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </span>
+    </a>
+
+  </section>
+
+  <footer>
+    <span>© 2026 Abdullah Rafat</span>
+    <span><a href="https://dobydragon.github.io/abdullah-portfolio/">Portfolio</a> · <a href="https://www.linkedin.com/in/abdulluh-rafat-b00208207/">LinkedIn</a></span>
+  </footer>
+
+</main>
+</body>
+</html>

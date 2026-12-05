@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dobydragon.github.io/zad-hr-portfolio/sitemap.xml

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dobydragon.github.io/tweety-portfolio/sitemap.xml
