@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sawa — El Sewedy In Sawa · Employee HR & Attendance App</title>
+<meta name="description" content="Sawa (El Sewedy In Sawa) is an internal employee self-service mobile app for El Sewedy Industries — location-verified attendance, leave and permission requests, payroll statements, org chart and profile management. Built with Flutter, bilingual English/Arabic with full RTL. Portfolio presentation with synthetic demo data." />
+<meta name="theme-color" content="#161F6E" />
+<meta name="author" content="El Sewedy Industries" />
+<meta name="keywords" content="El Sewedy, Sawa, HR app, employee self-service, attendance, geofencing, payroll, Flutter, leave requests, Egypt HR software" />
+<link rel="canonical" href="https://dobydragon.github.io/websites/elsewedy-sawa-portfolio/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="El Sewedy In Sawa" />
+<meta property="og:title" content="Sawa — Employee HR &amp; Attendance App" />
+<meta property="og:description" content="Location-verified attendance, leave requests, payroll statements and org chart for El Sewedy Industries employees. Flutter · EN/AR + RTL · synthetic demo data." />
+<meta property="og:url" content="https://dobydragon.github.io/websites/elsewedy-sawa-portfolio/" />
+<meta property="og:image" content="https://dobydragon.github.io/websites/elsewedy-sawa-portfolio/assets/img/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Sawa — Employee HR &amp; Attendance App" />
+<meta name="twitter:description" content="Location-verified attendance, leave requests, payroll and org chart for El Sewedy employees. Built with Flutter. Demo screens use synthetic data." />
+<meta name="twitter:image" content="https://dobydragon.github.io/websites/elsewedy-sawa-portfolio/assets/img/og-image.png" />
+
+<!-- Icons / manifest -->
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/icon-16.png" />
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+<link rel="manifest" href="site.webmanifest" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/styles.css" />
+
+<!-- JSON-LD structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "El Sewedy In Sawa",
+  "alternateName": "Sawa",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "HR & Employee Self-Service",
+  "operatingSystem": "iOS, Android",
+  "description": "Internal employee self-service mobile app for El Sewedy Industries: GPS-verified attendance, leave and permission requests, payroll statements, organization chart and profile management.",
+  "softwareVersion": "1.0.0",
+  "inLanguage": ["en", "ar"],
+  "author": { "@type": "Organization", "name": "El Sewedy Industries" },
+  "publisher": { "@type": "Organization", "name": "El Sewedy Industries" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "category": "Internal enterprise application" }
+}
+</script>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="header">
+  <div class="container nav">
+    <a href="#top" class="brand" aria-label="El Sewedy In Sawa — home">
+      <img src="assets/img/logo.png" alt="El Sewedy Industries" />
+      <span class="brand-sub">In&nbsp;Sawa</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#demo">Demo</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#users">Roles</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#security">Security</a>
+      <a href="#gallery">Screens</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="btn btn--primary" style="color:#fff">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" id="themeIcon"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a href="#contact" class="btn btn--primary desktop-cta">Request a demo</a>
+      <button class="icon-btn nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<span id="top"></span>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="hero-badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>
+        Internal HR platform · Flutter · iOS &amp; Android
+      </span>
+      <h1>The workday, <span class="accent">in one tap.</span></h1>
+      <p class="hero-lead">
+        <strong>Sawa</strong> is El Sewedy Industries' employee self-service app — GPS-verified
+        check-in/out, leave &amp; permission requests, payroll statements, the live org chart and
+        profile management, all inside one secure, bilingual mobile experience.
+      </p>
+      <div class="hero-cta">
+        <a href="#features" class="btn btn--primary">Explore features</a>
+        <a href="#gallery" class="btn btn--ghost">See the app
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="hero-meta">
+        <div class="mi"><b data-count="9" data-suffix="">0</b><span>Feature modules</span></div>
+        <div class="mi"><b data-count="2" data-suffix="">0</b><span>Languages · EN&nbsp;/&nbsp;AR</span></div>
+        <div class="mi"><b data-count="5" data-suffix="">0</b><span>Bottom-nav workspaces</span></div>
+        <div class="mi"><b data-count="100" data-suffix="%">0</b><span>On-device secure storage</span></div>
+      </div>
+    </div>
+
+    <div class="phones" aria-hidden="true">
+      <div class="phone phone--back"><img src="assets/screenshots/payroll-overview.png" alt="" loading="eager" /></div>
+      <div class="phone phone--main"><img src="assets/screenshots/check-out.png" alt="El Sewedy In Sawa home screen — swipe to check out with live shift clock" loading="eager" /></div>
+      <div class="float-tag t1"><span class="dot" style="background:var(--green)"></span> Checked in · on-site</div>
+      <div class="float-tag t2"><span class="dot" style="background:var(--cyan)"></span> Net salary ready</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STRIP ================= -->
+<div class="strip">
+  <div class="container">
+    <span>Built for El Sewedy Industries employees</span>
+    <div class="strip-items">
+      <b>🛰️ GPS geofencing</b>
+      <b>🔐 Encrypted storage</b>
+      <b>🌗 Light &amp; dark</b>
+      <b>🌐 English · العربية</b>
+      <b>📴 Offline-tolerant sessions</b>
+    </div>
+  </div>
+</div>
+
+<!-- ================= DEMO VIDEOS ================= -->
+<section class="section section--brand" id="demo">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Watch the demo</span>
+      <h2 class="title">Sawa in action</h2>
+      <p class="lead">Two short clips built from the demo screens in this gallery. Tap a phone to play; use the controls for sound-free playback.</p>
+    </div>
+    <div class="demo-grid">
+      <figure class="reveal video-item">
+        <div class="phone video-phone">
+          <video class="promo-video" controls playsinline preload="none"
+                 poster="assets/video/promo1-poster.jpg"
+                 aria-label="Sawa demo — attendance, payroll and organization chart">
+            <source src="assets/video/promo1.mp4" type="video/mp4" />
+            <a href="assets/video/promo1.mp4" style="color:var(--cyan-400)">Download demo 1</a>.
+          </video>
+          <button class="video-play" aria-label="Play demo video 1">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+        </div>
+        <figcaption>Attendance · payroll · org chart</figcaption>
+      </figure>
+      <figure class="reveal d1 video-item">
+        <div class="phone video-phone">
+          <video class="promo-video" controls playsinline preload="none"
+                 poster="assets/video/promo2-poster.jpg"
+                 aria-label="Sawa demo — profile, personal &amp; professional info and settings">
+            <source src="assets/video/promo2.mp4" type="video/mp4" />
+            <a href="assets/video/promo2.mp4" style="color:var(--cyan-400)">Download demo 2</a>.
+          </video>
+          <button class="video-play" aria-label="Play demo video 2">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+        </div>
+        <figcaption>Profile · information · settings</figcaption>
+      </figure>
+    </div>
+    <div class="center reveal d2" style="text-align:center;margin-top:2.4rem">
+      <a href="#gallery" class="btn btn--light">Browse all screens</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="reveal">
+      <span class="eyebrow">About the product</span>
+      <h2 class="title">One app for the whole employee lifecycle</h2>
+      <p class="lead">
+        <em>El Sewedy In Sawa</em> ("Sawa" — <span dir="rtl">سوا</span>, together) is an internal mobile
+        application provided by El Sewedy Industries Group to its workforce. It replaces scattered HR
+        touchpoints with a single, self-service hub that employees carry in their pocket.
+      </p>
+      <p>
+        From the moment an employee arrives on site and swipes to check in, through requesting annual
+        leave, reviewing a payslip breakdown, or looking up a colleague on the organization chart —
+        every routine HR interaction lives in Sawa. Account access and sensitive profile changes are
+        gated behind an administrator approval workflow, keeping the company's records accurate and
+        under control.
+      </p>
+      <ul class="checklist">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Employee self-service — attendance, leave, payroll, profile</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Location-verified attendance with company geofences</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Administrator approval for onboarding &amp; data edits</li>
+      </ul>
+    </div>
+    <div class="reveal d2">
+      <div class="stat-cards">
+        <div class="stat"><b data-count="9">0</b><span>Feature modules shipped</span></div>
+        <div class="stat"><b data-count="5">0</b><span>Bottom-nav workspaces</span></div>
+        <div class="stat"><b data-count="2">0</b><span>Locales with full RTL</span></div>
+        <div class="stat"><b>1938</b><span>El Sewedy heritage since</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+<section class="section section--tint" id="why">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Why Sawa</span>
+      <h2 class="title">Engineered like a product, not a form</h2>
+      <p class="lead">Design tokens straight from Figma, a strict layered architecture, and security decisions taken deliberately — the details that separate an internal tool from a real product.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card why-card reveal">
+        <span class="n">01</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg></div>
+        <h3>Design-system driven</h3>
+        <p>Every color, radius, shadow and type scale is a named token (navy #161F6E · cyan #0DBFD6) delivered as a Flutter <code>ThemeExtension</code> — pixel-consistent light &amp; dark, no hardcoded values.</p>
+      </div>
+      <div class="card why-card reveal d1">
+        <span class="n">02</span>
+        <div class="ico ico--green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Security by design</h3>
+        <p>Session credentials sit in the platform's encrypted storage, sessions renew quietly when they expire, and no analytics or crash-reporting SDK ships in the app.</p>
+      </div>
+      <div class="card why-card reveal d2">
+        <span class="n">03</span>
+        <div class="ico ico--navy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+        <h3>Feature-first architecture</h3>
+        <p>Cubit state management with clean separation — screen → cubit → remote data source → Dio. Each feature is self-contained and independently testable.</p>
+      </div>
+      <div class="card why-card reveal">
+        <span class="n">04</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></div>
+        <h3>Bilingual &amp; RTL-ready</h3>
+        <p>Full English and Arabic localization (241 strings each) with automatic right-to-left layout mirroring — the app feels native in both directions.</p>
+      </div>
+      <div class="card why-card reveal d1">
+        <div class="ico ico--red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <span class="n">05</span>
+        <h3>Location-verified truth</h3>
+        <p>Attendance is validated against company geofences using precise Haversine distance — remote-eligible sites pass automatically, everyone else must be genuinely on location.</p>
+      </div>
+      <div class="card why-card reveal d2">
+        <span class="n">06</span>
+        <div class="ico ico--navy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></svg></div>
+        <h3>Responsive on every screen</h3>
+        <p>A custom responsive engine scales from a 390dp design canvas across phones, tablets and large displays, honoring OS text-scaling for accessibility.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Features by module</span>
+      <h2 class="title">Everything an employee needs, grouped by workspace</h2>
+      <p class="lead">Nine modules across five bottom-nav workspaces. Badges are honest: <span style="color:var(--green);font-weight:700">Live</span> = wired to the backend API, <span style="color:var(--warning);font-weight:700">Prepared</span> = built into the stack, not yet activated.</p>
+    </div>
+    <div class="grid grid-3">
+
+      <div class="card reveal"><span class="tag-live">Live</span>
+        <div class="ico ico--navy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div>
+        <h3>Attendance &amp; check-in</h3>
+        <p>Swipe to check in / out with a live shift clock, GPS geofence validation against assigned work locations, monthly present / absent / late totals and a day-by-day working-hours log.</p>
+      </div>
+
+      <div class="card reveal d1"><span class="tag-live">Live</span>
+        <div class="ico ico--green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 12l2.5 2.5L16 9"/></svg></div>
+        <h3>Home dashboard</h3>
+        <p>A personalized greeting, today's shift card, the primary check-in action, recent requests and leave balances — the day's essentials on a single scroll.</p>
+      </div>
+
+      <div class="card reveal d2"><span class="tag-live">Live</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <h3>Payroll &amp; payslips</h3>
+        <p>Monthly salary overview with multiple payroll runs, a full earnings-vs-deductions breakdown (basic, allowances, overtime, insurance, tax), month-range filtering and downloadable slips.</p>
+      </div>
+
+      <div class="card reveal"><span class="tag-prep">Prepared</span>
+        <div class="ico ico--red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M8 15h3"/></svg></div>
+        <h3>Leave &amp; permission requests</h3>
+        <p>Request remote work, permissions or annual leave with date-range pickers, a permissions window and a reason note. Balances, history and a status calendar (pending / approved / rejected) complete the flow.</p>
+      </div>
+
+      <div class="card reveal d1"><span class="tag-live">Live</span>
+        <div class="ico ico--navy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
+        <h3>Profile &amp; identity</h3>
+        <p>General, personal and professional information — job title, department, contract, contacts, family details — with an edit request that routes to administrator approval before records change.</p>
+      </div>
+
+      <div class="card reveal d2"><span class="tag-live">Live</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5c-4 0-5 3-5 5M12 11.5c4 0 5 3 5 5"/></svg></div>
+        <h3>Organization chart</h3>
+        <p>An interactive hierarchy — managers above, the employee in the middle, direct reports below — with each colleague's photo preloaded from the staff directory.</p>
+      </div>
+
+      <div class="card reveal"><span class="tag-live">Live</span>
+        <div class="ico ico--green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h3>Auth &amp; onboarding</h3>
+        <p>Sign in by employee code, self-register (gated by admin approval), change password with strength guidance, and secure logout with server-side session revocation.</p>
+      </div>
+
+      <div class="card reveal d1"><span class="tag-live">Live</span>
+        <div class="ico ico--navy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 1 1-4 0v-.1A1.6 1.6 0 0 0 6 19.4a1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 2.6 15H2a2 2 0 1 1 0-4h.1A1.6 1.6 0 0 0 4 9.4l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 9 6.6h.1A1.6 1.6 0 0 0 10 5V4a2 2 0 1 1 4 0v.1A1.6 1.6 0 0 0 18 6l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.6 1.6 0 0 0 21.4 12H21"/></svg></div>
+        <h3>Settings &amp; preferences</h3>
+        <p>Toggle dark mode, switch language (English / Arabic), and manage OS-level location permissions — all persisted across launches.</p>
+      </div>
+
+      <div class="card reveal d2"><span class="tag-prep">Prepared</span>
+        <div class="ico ico--red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></div>
+        <h3>Notifications</h3>
+        <p>An in-app notifications inbox with a bell badge. The Firebase Cloud Messaging push pipeline is scaffolded in the codebase and ready to activate.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORKFLOW ================= -->
+<section class="section section--tint" id="workflow">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">How it works</span>
+      <h2 class="title">A day in Sawa, end to end</h2>
+      <p class="lead">From secure sign-in to an approved leave request — the core loop the app was designed around.</p>
+    </div>
+    <div class="flow">
+      <div class="step reveal"><div class="num">1</div><h4>Sign in securely</h4><p>Employee code and password sign you in; the session is stored encrypted on the device.</p></div>
+      <div class="step reveal d1"><div class="num">2</div><h4>Check in on-site</h4><p>Swipe to check in — GPS confirms you're inside an assigned work-location geofence.</p></div>
+      <div class="step reveal d2"><div class="num">3</div><h4>Work the day</h4><p>Track shift hours, view the payslip breakdown, browse the org chart and profile.</p></div>
+      <div class="step reveal d3"><div class="num">4</div><h4>Request time off</h4><p>Pick a leave type and dates, add a reason, and submit for review.</p></div>
+      <div class="step reveal d4"><div class="num">5</div><h4>Admin approves</h4><p>An administrator reviews and approves; the status updates and the balance adjusts.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= USER TYPES ================= -->
+<section class="section" id="users">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Roles &amp; permissions</span>
+      <h2 class="title">Two roles, one clear boundary</h2>
+      <p class="lead">The app ships one in-app role — the employee. Administrators act through an approval boundary that governs who gets in and what data can change.</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="card persona reveal">
+        <span class="role-pill">In-app user</span>
+        <h3>Employee</h3>
+        <p>The authenticated user of the mobile app. Full self-service across their own data, verified by their session token.</p>
+        <ul class="perm-list">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Check in / out and view attendance history</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Submit leave / permission / remote-work requests</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Read payroll statements &amp; download slips</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> View profile, org chart &amp; request data edits</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Change password &amp; manage app preferences</li>
+        </ul>
+      </div>
+      <div class="card persona admin reveal d1">
+        <span class="role-pill">Approval authority</span>
+        <h3>Administrator / HR</h3>
+        <p>A back-office authority (outside the mobile app) that governs access and the integrity of employee records through explicit approvals.</p>
+        <ul class="perm-list">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Approve new-account access requests before first login</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Review &amp; approve profile-information edit requests</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Approve / reject leave &amp; permission requests</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Revoke access on policy violation or offboarding</li>
+        </ul>
+        <p style="margin-top:1rem;font-size:.85rem;color:var(--text-3)"><em>The admin console is a separate back-office system; the app enforces the employee side of these boundaries.</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ARCHITECTURE ================= -->
+<section class="section section--brand" id="architecture">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Under the hood</span>
+      <h2 class="title">A clean, layered Flutter architecture</h2>
+      <p class="lead">Feature-first folders, Cubit state management and one disciplined path from a screen to the backend and back.</p>
+    </div>
+    <div class="arch-grid">
+      <div class="reveal">
+        <div class="arch-stack">
+          <div class="arch-layer"><b>Presentation</b><span>Screens &amp; widgets · responsive builders · design-token theming</span></div>
+          <div class="arch-layer"><b>State — Cubit / Bloc</b><span>Per-feature cubits emit immutable states the UI reacts to</span></div>
+          <div class="arch-layer"><b>Data sources</b><span>Remote data sources map API responses into typed models</span></div>
+          <div class="arch-layer"><b>Core — network / storage</b><span>HTTP client, interceptors, secure storage, session handling, services</span></div>
+          <div class="arch-layer"><b>Config — design tokens</b><span>AppColors ThemeExtension, palette, typography, spacing, radius</span></div>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <div class="arch-flow">
+          <div class="node"><span class="badge">UI</span> Screen dispatches an intent</div>
+          <div class="arrow">↓</div>
+          <div class="node"><span class="badge">C</span> Cubit orchestrates &amp; emits state</div>
+          <div class="arrow">↓</div>
+          <div class="node"><span class="badge">DS</span> Remote data source builds the call</div>
+          <div class="arrow">↓</div>
+          <div class="node"><span class="badge">IX</span> Log → Retry → Error interceptors</div>
+          <div class="arrow">↓</div>
+          <div class="node"><span class="badge">API</span> The company's HR backend</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TECH STACK ================= -->
+<section class="section" id="tech">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Tech stack</span>
+      <h2 class="title">Chosen for reliability, detected from the code</h2>
+      <p class="lead">Every dependency below is declared in <code>pubspec.yaml</code> — no aspirational tooling.</p>
+    </div>
+    <div class="tech-grid">
+      <div class="tech reveal"><b>Flutter <span class="v">SDK 3.11</span></b><span>Cross-platform UI — iOS, Android &amp; more from one codebase</span></div>
+      <div class="tech reveal"><b>Dart <span class="v">3.11</span></b><span>Sound, null-safe application language</span></div>
+      <div class="tech reveal"><b>bloc / flutter_bloc <span class="v">9.x</span></b><span>Cubit state management across all features</span></div>
+      <div class="tech reveal"><b>dio <span class="v">5.9</span></b><span>HTTP client for all backend calls</span></div>
+      <div class="tech reveal"><b>dio_smart_retry <span class="v">7.0</span></b><span>Automatic retry with backoff on transient failures</span></div>
+      <div class="tech reveal"><b>flutter_secure_storage <span class="v">10.3</span></b><span>Encrypted storage for session credentials</span></div>
+      <div class="tech reveal"><b>geolocator <span class="v">13.0</span></b><span>Device GPS for attendance geofencing</span></div>
+      <div class="tech reveal"><b>flutter_localizations <span class="v">intl</span></b><span>EN / AR localization &amp; date formatting</span></div>
+      <div class="tech reveal"><b>flutter_svg <span class="v">2.3</span></b><span>Crisp vector icons &amp; illustrations</span></div>
+      <div class="tech reveal"><b>shared_preferences <span class="v">2.5</span></b><span>Theme &amp; language persistence</span></div>
+      <div class="tech reveal"><b>device_info_plus <span class="v">13.1</span></b><span>Device identity for login binding</span></div>
+      <div class="tech reveal"><b>fluttertoast <span class="v">9.1</span></b><span>Lightweight user feedback toasts</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SECURITY ================= -->
+<section class="section section--tint" id="security">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Security &amp; privacy</span>
+      <h2 class="title">A deliberate, defense-minded session model</h2>
+    </div>
+    <div class="split">
+      <div class="reveal">
+        <div class="sec-list">
+          <div class="sec-item"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/></svg></div><div><h4>Encrypted on-device storage</h4><p>Session credentials are held in the platform's encrypted storage — Keychain on iOS, Keystore on Android — separate from ordinary preferences.</p></div></div>
+          <div class="sec-item"><div class="ico ico--navy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h4>Sessions that keep up</h4><p>Expired sessions renew quietly when the app can, and a genuine conflict — a session taken over elsewhere — ends in a clean logout rather than a stuck screen.</p></div></div>
+          <div class="sec-item"><div class="ico ico--red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><h4>Location used only to verify attendance</h4><p>GPS is read only during check-in and check-out to confirm presence at an authorized site — never tracked continuously and never shipped for any other purpose.</p></div></div>
+          <div class="sec-item"><div class="ico ico--green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><div><h4>No tracking SDKs</h4><p>No analytics, advertising or crash-reporting SDK ships in the app. Error logging runs on the device and only in debug builds.</p></div></div>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <div class="token-card" style="font-size:.92rem;line-height:2">
+<b style="color:#fff">Privacy posture</b><br/>
+· No third-party analytics or ad SDKs<br/>
+· No continuous location tracking<br/>
+· No employee data sold or shared outside the company<br/>
+· Credentials never stored in plain text<br/>
+· Role-based access, with edits gated by HR approval
+        </div>
+        <p style="margin-top:1rem;font-size:.86rem;color:var(--text-3)">Privacy is a design constraint here, not a policy page bolted on afterwards.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LOCALIZATION ================= -->
+<section class="section" id="localization">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Localization</span>
+      <h2 class="title">Truly bilingual — English &amp; العربية</h2>
+      <p class="lead">Two complete locales generated with <code>intl_utils</code>, with automatic right-to-left layout for Arabic.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card lang-card reveal"><div class="flag">🇬🇧</div><h3>English</h3><p>241 localized strings covering every screen, error message and form label.</p></div>
+      <div class="card lang-card reveal d1"><div class="flag">🇪🇬</div><h3 class="rtl-demo">العربية</h3><p class="rtl-demo">241 نصًا مترجمًا مع دعم كامل للاتجاه من اليمين إلى اليسار في كل الشاشات.</p></div>
+      <div class="card lang-card reveal d2"><div class="flag">🔁</div><h3>Instant switch</h3><p>Change language in Settings; the choice persists and the whole UI mirrors direction on the fly.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NOTIFICATIONS + ANALYTICS ================= -->
+<section class="section section--tint" id="insights">
+  <div class="container">
+    <div class="grid grid-2" style="align-items:stretch">
+      <div class="card reveal" style="padding:clamp(1.6rem,3vw,2.4rem)">
+        <span class="eyebrow">Notifications</span>
+        <h3 style="font-size:1.4rem">In-app inbox, push-ready</h3>
+        <p>Employees see updates in a dedicated notifications screen with a bell badge on their profile. The Firebase Cloud Messaging pipeline — token refresh, server registration and delivery — is scaffolded in the codebase and can be switched on without re-architecting.</p>
+        <p style="margin:0"><span class="tag-prep" style="position:static;display:inline-block">Push · Prepared</span> &nbsp; <span style="color:var(--green);font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em">In-app inbox · Live UI</span></p>
+      </div>
+      <div class="card reveal d1" style="padding:clamp(1.6rem,3vw,2.4rem)">
+        <span class="eyebrow">Analytics &amp; reporting</span>
+        <h3 style="font-size:1.4rem">Numbers employees can act on</h3>
+        <p>Reporting is built into the experience rather than bolted on: a monthly attendance summary (present / absent / late), a per-day working-hours log, and a full payroll statement with earnings, deductions, tax pools and multiple pay runs — each figure sourced from the HR backend.</p>
+        <div class="grid grid-3" style="gap:.7rem;margin-top:.4rem">
+          <div class="stat" style="padding:.9rem"><b data-count="13">0</b><span>Present days</span></div>
+          <div class="stat" style="padding:.9rem"><b data-count="2">0</b><span>Absences</span></div>
+          <div class="stat" style="padding:.9rem"><b data-count="4">0</b><span>Late-ins</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Screenshots</span>
+      <h2 class="title">See Sawa in motion</h2>
+      <p class="lead">Demo screens built for this portfolio, with synthetic names, numbers and figures. Filter by area, then click any screen — use ← → and Esc in the lightbox.</p>
+    </div>
+    <div class="filters reveal" id="filters" role="tablist">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="onboarding">Onboarding</button>
+      <button class="filter-btn" data-filter="attendance">Attendance</button>
+      <button class="filter-btn" data-filter="payroll">Payroll</button>
+      <button class="filter-btn" data-filter="profile">Profile</button>
+      <button class="filter-btn" data-filter="hierarchy">Org chart</button>
+      <button class="filter-btn" data-filter="security">Security &amp; info</button>
+    </div>
+    <div class="gallery reveal" id="galleryGrid"><!-- injected by JS --></div>
+  </div>
+</section>
+
+<!-- ================= ADMIN / APPROVALS ================= -->
+<section class="section section--tint" id="admin">
+  <div class="container split">
+    <div class="reveal">
+      <span class="eyebrow">Administration &amp; approvals</span>
+      <h2 class="title">Access &amp; data integrity, gated by approval</h2>
+      <p class="lead">Sawa is employee-facing, but every sensitive action answers to an administrator. Two gates keep the company's records trustworthy.</p>
+      <div class="timeline">
+        <div class="ev reveal"><div class="bul"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 11l-3 3-2-2"/></svg></div><div><h4>Employee self-registers</h4><p>A new hire submits an access request with their employee code.</p></div></div>
+        <div class="ev admin-ev reveal d1"><div class="bul"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div><div><h4>Administrator approves access</h4><p>Until approval, sign-in is blocked; the app politely waits and unlocks automatically once granted.</p></div></div>
+        <div class="ev reveal d2"><div class="bul"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M11 4H4v16h16v-7"/><path d="M18.5 2.5a2.1 2.1 0 0 1 3 3L12 15l-4 1 1-4z"/></svg></div><div><h4>Employee requests a data edit</h4><p>Changing personal details submits a request rather than writing directly.</p></div></div>
+        <div class="ev admin-ev reveal d3"><div class="bul"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg></div><div><h4>Administrator approves the change</h4><p>Once approved, the record updates — keeping HR data accurate and auditable.</p></div></div>
+      </div>
+    </div>
+    <div class="reveal d1" style="display:grid;place-items:center">
+      <div class="phone phone--main" style="transform:none">
+        <img src="assets/screenshots/change-password.png" alt="Approval and credentials screen in El Sewedy In Sawa" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MOBILE APP ================= -->
+<section class="section section--brand" id="mobile">
+  <div class="container split">
+    <div class="reveal" style="display:grid;place-items:center">
+      <div class="phones" style="min-height:440px">
+        <div class="phone phone--back"><img src="assets/screenshots/attendance-log.png" alt="" loading="lazy" /></div>
+        <div class="phone phone--main"><img src="assets/screenshots/home-dashboard.png" alt="Home dashboard with monthly attendance summary" loading="lazy" /></div>
+      </div>
+    </div>
+    <div class="reveal d1">
+      <span class="eyebrow">Mobile app</span>
+      <h2 class="title">Native feel on iOS &amp; Android</h2>
+      <p class="lead">One Flutter codebase, tuned for real devices.</p>
+      <ul class="checklist" style="margin-top:1.4rem">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> <span style="color:rgba(255,255,255,.9)">Custom splash &amp; adaptive launcher icons</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> <span style="color:rgba(255,255,255,.9)">Responsive from small phones to tablets</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> <span style="color:rgba(255,255,255,.9)">Light &amp; dark themes with a single source of truth</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> <span style="color:rgba(255,255,255,.9)">Offline-tolerant sessions that survive dropouts</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="title">Questions, answered honestly</h2>
+    </div>
+    <div class="faq reveal">
+      <details open><summary>What is El Sewedy In Sawa? <span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></summary><p>It's an internal employee self-service mobile app for El Sewedy Industries. Employees use it for attendance, leave and permission requests, payroll statements, the organization chart, and managing their profile — all in one secure place.</p></details>
+      <details><summary>How does attendance verification work? <span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></summary><p>When you swipe to check in or out, the app reads your GPS position and compares it against your assigned work locations using precise Haversine distance. Remote-eligible sites pass automatically; otherwise you must be within the location's allowed radius. Location is only read during these actions.</p></details>
+      <details><summary>Why do some features show a "Prepared" badge? <span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></summary><p>We label features honestly. "Live" means the flow is wired to the backend API. "Prepared" means it's built into the app and stack — like the Firebase push pipeline — but not yet switched on. We never claim capabilities the code doesn't contain.</p></details>
+      <details><summary>Which languages are supported? <span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></summary><p>English and Arabic, each with 241 localized strings. Arabic automatically flips the layout to right-to-left, and the language choice is remembered between sessions.</p></details>
+      <details><summary>How is my session kept secure? <span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></summary><p>Session credentials live in the device's encrypted storage — Keychain on iOS, Keystore on Android — never in plain text. Expired sessions renew quietly when the app can, and a genuine conflict ends in a clean logout. No analytics or crash-reporting SDK ships in the app.</p></details>
+      <details><summary>Does a new employee get instant access? <span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></summary><p>No — self-registration creates an access request that an administrator must approve before the first sign-in. The app waits and unlocks automatically once approval is granted.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section class="section section--tint" id="pricing">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Pricing</span>
+      <h2 class="title">Packaging (illustrative)</h2>
+      <p class="lead">Sawa is an internal El Sewedy application. The tiers below are placeholders to illustrate how a rollout could be packaged — not a commercial offer.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price reveal">
+        <h3>Team</h3>
+        <div class="amt">—<small> / seat</small></div>
+        <p class="muted">Single-site pilot</p>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Attendance &amp; check-in</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Leave requests</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> EN / AR &amp; dark mode</li>
+        </ul>
+        <a href="#contact" class="btn btn--ghost">Talk to us</a>
+      </div>
+      <div class="price featured reveal d1">
+        <h3>Enterprise</h3>
+        <div class="amt">—<small> / custom</small></div>
+        <p class="muted">Multi-site, full HR suite</p>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Everything in Team</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Payroll &amp; org chart</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Admin approval workflows</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Geofenced work locations</li>
+        </ul>
+        <a href="#contact" class="btn btn--primary">Request a demo</a>
+      </div>
+      <div class="price reveal d2">
+        <h3>Scale</h3>
+        <div class="amt">—<small> / group</small></div>
+        <p class="muted">Group-wide with add-ons</p>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Everything in Enterprise</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Push notifications (activation)</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg> Custom integrations &amp; SSO</li>
+        </ul>
+        <a href="#contact" class="btn btn--ghost">Talk to us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact-card reveal">
+      <div>
+        <span class="eyebrow" style="color:var(--cyan-400)">Get in touch</span>
+        <h2 class="title" style="color:#fff">Want a walkthrough of Sawa?</h2>
+        <p style="color:rgba(255,255,255,.85)">This site is a portfolio presentation of an internal HR app, built with synthetic demo data. For a walkthrough, or a look at the code and other projects, get in touch.</p>
+        <a href="https://dobydragon.github.io/abdullah-portfolio/" class="btn btn--light">More of my work</a>
+      </div>
+      <div class="contact-list">
+        <a href="https://dobydragon.github.io/abdullah-portfolio/"><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span> dobydragon.github.io/abdullah-portfolio</a>
+        <div><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10a8 8 0 1 0-16 0c0 6 8 10 8 10z"/><circle cx="12" cy="12" r="3"/></svg></span> El Sewedy Industries Group · Egypt</div>
+        <div><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg></span> iOS &amp; Android · v1.0.0</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="fbrand">
+        <img src="assets/img/logo-white.png" alt="El Sewedy Industries" />
+        <p>El Sewedy In Sawa — the internal HR &amp; employee self-service app that brings the workday together.</p>
+      </div>
+      <div>
+        <h5>Product</h5>
+        <a href="#features">Features</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#gallery">Screens</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+      <div>
+        <h5>Platform</h5>
+        <a href="#architecture">Architecture</a>
+        <a href="#tech">Tech stack</a>
+        <a href="#security">Security</a>
+        <a href="#localization">Localization</a>
+      </div>
+      </div>
+    <div class="footer-bottom">
+      <span>© 2026 El Sewedy Industries · El Sewedy In Sawa. For authorized employees only.</span>
+      <div class="badges">
+        <span>Flutter</span><span>Dart</span><span>Bloc</span><span>Dio</span><span>EN / AR</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+  <img id="lbImg" src="" alt="" />
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next">›</button>
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

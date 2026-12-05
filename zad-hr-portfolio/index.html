@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Zad HR — Attendance, Leave &amp; Payroll Platform for Modern Teams</title>
+
+<!-- Primary Meta -->
+<meta name="description" content="Zad HR is a multi-tenant, bilingual (Arabic/English) HR platform for geofenced attendance, leave management, payroll payslips, loans and complaints — built with Flutter on an Odoo backend." />
+<meta name="keywords" content="HR software, attendance app, leave management, payroll, payslip, employee self-service, geofencing attendance, Flutter HR app, Odoo HR, multi-tenant HR, Arabic HR app, Zad Solutions" />
+<meta name="author" content="Zad Solutions" />
+<meta name="theme-color" content="#001e54" />
+<link rel="canonical" href="https://dobydragon.github.io/websites/zad-hr-portfolio/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Zad HR" />
+<meta property="og:title" content="Zad HR — Attendance, Leave &amp; Payroll for Modern Teams" />
+<meta property="og:description" content="Geofenced attendance, multi-stage leave &amp; loan approvals, payslips, and complaints — a bilingual, multi-tenant HR platform built with Flutter." />
+<meta property="og:image" content="assets/images/og-image.png" />
+<meta property="og:url" content="https://dobydragon.github.io/websites/zad-hr-portfolio/" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Zad HR — Attendance, Leave &amp; Payroll Platform" />
+<meta name="twitter:description" content="A bilingual, multi-tenant HR platform: geofenced attendance, leave &amp; loan approvals, payslips and complaints. Built with Flutter." />
+<meta name="twitter:image" content="assets/images/og-image.png" />
+
+<!-- Icons -->
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png" />
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+<link rel="manifest" href="site.webmanifest" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/style.css" />
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Zad HR",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Android, iOS",
+  "description": "Multi-tenant, bilingual HR platform for geofenced attendance, leave management, payroll payslips, loans and complaints. Built with Flutter on an Odoo backend.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "featureList": [
+    "Geofenced attendance check-in/check-out",
+    "Leave requests and multi-stage approvals",
+    "Payslip preview and download",
+    "Employee loans and approvals",
+    "Complaints management",
+    "Arabic and English with RTL support"
+  ],
+  "author": { "@type": "Organization", "name": "Zad Solutions" }
+}
+</script>
+</head>
+<body>
+
+<div class="progress"></div>
+
+<!-- ===================== NAV ===================== -->
+<nav class="nav">
+  <div class="container nav__inner">
+    <a href="#home" class="brand">
+      <img src="assets/images/app-icon.jpg" alt="Zad HR logo" class="brand__logo" />
+      <span>Zad HR<small>by Zad Solutions</small></span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#workflow">Workflow</a></li>
+      <li><a href="#roles">User Types</a></li>
+      <li><a href="#demo">Demo</a></li>
+      <li><a href="#gallery">Screenshots</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a href="#contact" class="btn btn--primary">Request a Demo</a>
+      <button class="nav__toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero" id="home">
+  <div class="hero__blob floaty"></div>
+  <div class="container hero__grid">
+    <div class="hero__content" data-reveal>
+      <span class="hero__badge"><span class="dot"></span> Bilingual · Multi-tenant · Mobile-first HR</span>
+      <h1>The HR platform your team <span class="grad">actually opens every day</span></h1>
+      <p class="hero__sub">Zad HR puts attendance, leaves, payslips, loans and complaints in one bilingual mobile app — with geofenced check-in and multi-stage approvals, ready for every company on its own secure workspace.</p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary">Request a Demo →</a>
+        <a href="#gallery" class="btn btn--ghost">View Screenshots</a>
+      </div>
+      <div class="hero__stats">
+        <div><div class="num" data-count="8">0</div><div class="lbl">Employee modules</div></div>
+        <div><div class="num" data-count="2">0</div><div class="lbl">Languages · RTL</div></div>
+        <div><div class="num" data-count="45">0</div><div class="lbl">App screens</div></div>
+        <div><div class="num" data-count="2">0</div><div class="lbl">Mobile platforms</div></div>
+      </div>
+    </div>
+    <div class="hero__visual" data-reveal data-delay="2">
+      <div class="phone phone--back">
+        <img src="assets/screenshots/payroll-1.jpg" alt="Payslip screen" loading="eager" />
+      </div>
+      <div class="phone phone--main floaty">
+        <div class="phone__notch"></div>
+        <img src="assets/screenshots/attendance-1.jpg" alt="Attendance check-in screen" loading="eager" />
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== TRUST STRIP ===================== -->
+<section class="trust">
+  <div class="container trust__inner">
+    <span>Built with a production stack</span>
+    <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Flutter</span>
+    <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Firebase Core</span>
+    <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Odoo backend</span>
+    <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Bloc / Cubit</span>
+    <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Geolocation</span>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">About the product</div>
+      <h2>One workspace for the whole employee lifecycle</h2>
+      <p>Zad HR is a Flutter application backed by a multi-tenant Odoo platform. Every company runs in its own secure workspace, so employees and administrators manage the daily HR flow from their phones without sharing data.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card feature-card" data-reveal>
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/><path d="M2 12h20M12 2a15 15 0 010 20M12 2a15 15 0 000 20"/></svg></div>
+        <h3>The problem it solves</h3>
+        <p>Paper attendance sheets, WhatsApp leave requests and lost payslips slow teams down. Zad HR replaces them with a single, auditable mobile flow.</p>
+      </div>
+      <div class="card feature-card" data-reveal data-delay="1">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+        <h3>Who it's for</h3>
+        <p>Small-to-mid companies and enterprise branches that need field-ready attendance, structured approvals and self-service payroll for every employee.</p>
+      </div>
+      <div class="card feature-card" data-reveal data-delay="2">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <h3>How it's delivered</h3>
+        <p>A single Flutter codebase ships to Android and iOS. Each company runs on its own isolated Odoo instance, with no shared data.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY CHOOSE US ===================== -->
+<section class="section section--alt" id="why">
+  <div class="container why__grid">
+    <div data-reveal>
+      <div class="eyebrow">Why choose Zad HR</div>
+      <h2>Designed for the way work really happens</h2>
+      <p>Every feature maps to a real, verified capability in the app — not a wishlist. Here's what makes it dependable on day one.</p>
+      <div class="why__list">
+        <div class="why__item">
+          <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <div><h4>Location-verified attendance</h4><p>Check-in and check-out are validated against the company's geofences, so time records are trustworthy.</p></div>
+        </div>
+        <div class="why__item">
+          <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <div><h4>Multi-stage approvals</h4><p>Leaves and loans move through first, second and HR approval stages — enforced on the server, not just the UI.</p></div>
+        </div>
+        <div class="why__item">
+          <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <div><h4>Truly bilingual</h4><p>Full Arabic and English with correct right-to-left layout, date handling and locale-aware formatting.</p></div>
+        </div>
+        <div class="why__item">
+          <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <div><h4>Isolated per-company workspaces</h4><p>Multi-tenant by design: each business connects to its own backend and sees only its own data and modules.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="why__media" data-reveal data-delay="2">
+      <img src="assets/screenshots/attendance-3.jpg" alt="Attendance home screen" loading="lazy" />
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FEATURES ===================== -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">Features</div>
+      <h2>Everything an employee needs, in one tap</h2>
+      <p>Eight production modules covering attendance, time-off, payroll and employee relations.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card" data-reveal>
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <h3>Geofenced Attendance</h3>
+        <p>Live clock, one-tap check-in/out, and location validation against company radiuses. Times are cached locally and synced.</p>
+      </div>
+      <div class="card" data-reveal data-delay="1">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+        <h3>Leave Management</h3>
+        <p>Day- or hour-based requests, leave types, remaining balances, compensatory leave and document attachments.</p>
+      </div>
+      <div class="card" data-reveal data-delay="2">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></div>
+        <h3>Payslips &amp; Payroll</h3>
+        <p>Browse pay history, preview payslip PDFs in-app, and save them to the device — with connectivity checks.</p>
+      </div>
+      <div class="card" data-reveal>
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+        <h3>Employee Loans</h3>
+        <p>Request loans by type and amount, then track them through first-approver, second-approver and HR review.</p>
+      </div>
+      <div class="card" data-reveal data-delay="1">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+        <h3>Complaints &amp; Cases</h3>
+        <p>Raise complaints with attachments, follow the reply thread, and let HR review, respond and close them.</p>
+      </div>
+      <div class="card" data-reveal data-delay="2">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg></div>
+        <h3>Attendance Reports</h3>
+        <p>A personal activity timeline of check-ins and check-outs, with pull-to-refresh and per-user history.</p>
+      </div>
+      <div class="card" data-reveal>
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 00-16 0"/></svg></div>
+        <h3>Profile &amp; Self-Service</h3>
+        <p>View profile details, change language, reset passwords and manage account settings from the drawer.</p>
+      </div>
+      <div class="card" data-reveal data-delay="1">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><path d="M21 12c0 4.97-4.03 9-9 9s-9-4.03-9-9 4.03-9 9-9c1.5 0 2.91.37 4.15 1.02"/></svg></div>
+        <h3>Approvals Hub (HR)</h3>
+        <p>Admins get a dedicated hub to approve or refuse employee leaves and loans, with refusal reasons.</p>
+      </div>
+      <div class="card" data-reveal data-delay="2">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l7 4v6c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z"/></svg></div>
+        <h3>Secure Sessions</h3>
+        <p>Server-verified sessions, automatic logout on auth failure, and per-user state reset prevent data leakage.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WORKFLOW ===================== -->
+<section class="section section--alt" id="workflow">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">How it works</div>
+      <h2>From onboarding to approval in four steps</h2>
+      <p>The real user journey, straight from the app's flow.</p>
+    </div>
+    <div class="steps">
+      <div class="step" data-reveal><div class="step__num">1</div><h4>Connect your company</h4><p>Pick your company workspace and enter your employee code. The app connects you to your team's space.</p></div>
+      <div class="step" data-reveal data-delay="1"><div class="step__num">2</div><h4>Verify &amp; sign in</h4><p>Email + OTP verification (with optional manager confirmation) creates your account and validates the session.</p></div>
+      <div class="step" data-reveal data-delay="2"><div class="step__num">3</div><h4>Work day-to-day</h4><p>Check in on location, request leave or a loan, view payslips, and raise complaints — all from the home shell.</p></div>
+      <div class="step" data-reveal data-delay="3"><div class="step__num">4</div><h4>Approve &amp; track</h4><p>Managers and HR review requests through multi-stage approvals; everyone tracks status in real time.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== USER TYPES ===================== -->
+<section class="section" id="roles">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">User types</div>
+      <h2>Two roles, tuned per tenant</h2>
+      <p>Access is driven by an admin flag returned at login, with extra modules enabled per company configuration.</p>
+    </div>
+    <div class="grid grid-3 roles-grid">
+      <div class="role-card role-card--employee" data-reveal>
+        <div class="role-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M6 21v-2a4 4 0 014-4h4a4 4 0 014 4v2"/></svg></div>
+        <h3>Employee</h3>
+        <p>Every signed-in team member.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Geofenced check-in / out</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Leave requests &amp; balances</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Payslip preview &amp; download</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Loans &amp; complaints (per tenant)</li>
+        </ul>
+      </div>
+      <div class="role-card role-card--admin" data-reveal data-delay="1">
+        <div class="role-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 2l7 4v6c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Admin / HR</h3>
+        <p>Users flagged as administrators.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Approve / refuse leave requests</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Multi-stage loan approvals</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Complaints review &amp; replies</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Leave-flow &amp; history dashboards</li>
+        </ul>
+      </div>
+      <div class="role-card role-card--manager" data-reveal data-delay="2">
+        <div class="role-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <h3>Tenant Configuration</h3>
+        <p>Per-company feature gating.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Base attendance + leave + payroll</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Optional loans &amp; complaints</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Advanced leave-flow module</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Isolated data per company</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ARCHITECTURE ===================== -->
+<section class="section section--deep" id="architecture">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">Architecture</div>
+      <h2>A clean, layered Flutter architecture</h2>
+      <p>Feature-first structure with Bloc/Cubit state management and a singleton network layer.</p>
+    </div>
+    <div class="arch">
+      <div class="arch__layer" data-reveal>
+        <h4>Presentation <span class="badge">Flutter UI</span></h4>
+        <ul>
+          <li>Feature-first screens &amp; widgets</li>
+          <li>Animated bottom-nav shell</li>
+          <li>ScreenUtil + custom Responsive helpers</li>
+          <li>Adaptive tablet &amp; phone layouts</li>
+        </ul>
+      </div>
+      <div class="arch__layer" data-reveal data-delay="1">
+        <h4>State <span class="badge">Bloc / Cubit</span></h4>
+        <ul>
+          <li>MultiBlocProvider app root</li>
+          <li>Per-feature cubits (lazy)</li>
+          <li>Global BlocObserver</li>
+          <li>User-state reset on logout</li>
+        </ul>
+      </div>
+      <div class="arch__layer" data-reveal data-delay="2">
+        <h4>Data &amp; Core <span class="badge">Dio · Cache</span></h4>
+        <ul>
+          <li>Singleton Dio REST client</li>
+          <li>Local cache layer</li>
+          <li>Session &amp; tenant managers</li>
+          <li>Geolocation service layer</li>
+        </ul>
+      </div>
+    </div>
+    <p class="arch__flow" data-reveal>Flutter app → Dio HTTP client → Odoo backend · Firebase Core initialized at bootstrap</p>
+  </div>
+</section>
+
+<!-- ===================== TECHNOLOGY ===================== -->
+<section class="section" id="tech">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">Technology stack</div>
+      <h2>Detected directly from the codebase</h2>
+      <p>Every technology below is a real dependency in <code>pubspec.yaml</code> or platform configuration.</p>
+    </div>
+    <div class="tech-grid">
+      <div class="tech" data-reveal><div class="tech__logo"><svg viewBox="0 0 24 24" fill="#54a22b"><path d="M13.6 1.6L4 11.2l3 3 12.6-12.6zM13.6 11.2L8.4 16.4l5.2 5.2h6L14.4 16z"/></svg></div><div class="tech__name">Flutter</div><div class="tech__cat">Framework</div></div>
+      <div class="tech" data-reveal data-delay="1"><div class="tech__logo"><svg viewBox="0 0 24 24" fill="#001e54"><circle cx="12" cy="12" r="6"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4" stroke="#001e54" stroke-width="2"/></svg></div><div class="tech__name">Dart</div><div class="tech__cat">Language</div></div>
+      <div class="tech" data-reveal data-delay="2"><div class="tech__logo"><svg viewBox="0 0 24 24" fill="#FFA000"><path d="M4 18l6-14 3 5-4 9zm12-8l3 8-9 4 4-9z"/></svg></div><div class="tech__name">Firebase</div><div class="tech__cat">Core / Auth / FCM</div></div>
+      <div class="tech" data-reveal data-delay="3"><div class="tech__logo"><svg viewBox="0 0 24 24" fill="#54a22b"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12h8M12 8v8" stroke="#fff" stroke-width="2"/></svg></div><div class="tech__name">Bloc / Cubit</div><div class="tech__cat">State</div></div>
+      <div class="tech" data-reveal><div class="tech__logo"><svg viewBox="0 0 24 24" fill="#202053"><circle cx="12" cy="12" r="9"/><path d="M7 12h10M12 7v10" stroke="#fff" stroke-width="2"/></svg></div><div class="tech__name">Dio</div><div class="tech__cat">HTTP client</div></div>
+      <div class="tech" data-reveal data-delay="1"><div class="tech__logo"><svg viewBox="0 0 24 24" fill="#714B67"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="4" fill="#fff"/></svg></div><div class="tech__name">Odoo</div><div class="tech__cat">Backend</div></div>
+      <div class="tech" data-reveal data-delay="2"><div class="tech__logo"><svg viewBox="0 0 24 24" fill="none" stroke="#54a22b" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div class="tech__name">Geolocator</div><div class="tech__cat">Location</div></div>
+      <div class="tech" data-reveal data-delay="3"><div class="tech__logo"><svg viewBox="0 0 24 24" fill="none" stroke="#001e54" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18"/></svg></div><div class="tech__name">SharedPreferences</div><div class="tech__cat">Local cache</div></div>
+      <div class="tech" data-reveal><div class="tech__logo"><svg viewBox="0 0 24 24" fill="none" stroke="#FFA000" stroke-width="2"><path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/><path d="M12 6v6l4 2"/></svg></div><div class="tech__name">Cloud Messaging</div><div class="tech__cat">Notifications</div></div>
+      <div class="tech" data-reveal data-delay="1"><div class="tech__logo"><svg viewBox="0 0 24 24" fill="none" stroke="#54a22b" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/></svg></div><div class="tech__name">PDF View</div><div class="tech__cat">Payslips</div></div>
+      <div class="tech" data-reveal data-delay="2"><div class="tech__logo"><svg viewBox="0 0 24 24" fill="none" stroke="#202053" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M2 12h20"/></svg></div><div class="tech__name">intl / l10n</div><div class="tech__cat">AR / EN</div></div>
+      <div class="tech" data-reveal data-delay="3"><div class="tech__logo"><svg viewBox="0 0 24 24" fill="none" stroke="#001e54" stroke-width="2"><path d="M5 12.55a11 11 0 0114 0M8.5 16a6 6 0 017 0M2 8.82a15 15 0 0120 0M12 20h.01"/></svg></div><div class="tech__name">Connectivity</div><div class="tech__cat">Network state</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SECURITY ===================== -->
+<section class="section section--deep" id="security">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">Security &amp; sessions</div>
+      <h2>Sessions verified, data isolated</h2>
+      <p>Security is enforced at the session, tenant and location layers.</p>
+    </div>
+    <div class="sec-grid">
+      <div class="sec-card" data-reveal><div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div><h4>Server-verified sessions</h4><p>Cached sessions are re-validated against the server on launch; an auth failure forces an immediate, safe logout.</p></div>
+      <div class="sec-card" data-reveal data-delay="1"><div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l7 4v6c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z"/></svg></div><h4>Tenant isolation</h4><p>Each company runs on its own Odoo instance. Data, modules and approvals never cross tenant boundaries.</p></div>
+      <div class="sec-card" data-reveal data-delay="2"><div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div><h4>Offline-aware cache</h4><p>Session, company configuration and attendance times are cached locally, so the app opens fast and keeps working on a weak connection.</p></div>
+      <div class="sec-card" data-reveal><div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4z"/></svg></div><h4>Per-user state reset</h4><p>All in-memory cubit state is wiped on logout or user switch, preventing any cross-user data leakage.</p></div>
+      <div class="sec-card" data-reveal data-delay="1"><div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div><h4>Location integrity</h4><p>Attendance requires being inside a company geofence; permission and service state are checked before every action.</p></div>
+      <div class="sec-card" data-reveal data-delay="2"><div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div><h4>Server-side approvals</h4><p>Approval permissions for leaves and loans are decided by the backend — the client cannot bypass authorization.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LOCALIZATION + NOTIFICATIONS ===================== -->
+<section class="section" id="localization">
+  <div class="container split">
+    <div class="panel panel--green" data-reveal>
+      <div class="eyebrow">Localization</div>
+      <h3>Bilingual &amp; RTL-ready</h3>
+      <p>Zad HR ships with full Arabic and English localization, generated from ARB resource files, with correct right-to-left rendering for Arabic.</p>
+      <div>
+        <span class="lang-pill"><span class="flag">🇬🇧</span> English (LTR)</span>
+        <span class="lang-pill"><span class="flag">🇸🇦</span> العربية (RTL)</span>
+      </div>
+      <ul style="margin-top:18px; display:grid; gap:10px;">
+        <li>✓ Directionality switches automatically per locale</li>
+        <li>✓ Locale-aware dates &amp; number formatting (intl)</li>
+        <li>✓ Language preference persists across logout</li>
+      </ul>
+    </div>
+    <div class="panel panel--blue" data-reveal data-delay="1" id="notifications">
+      <div class="eyebrow">Notifications &amp; alerts</div>
+      <h3>In-app alerting, FCM-ready</h3>
+      <p>The app keeps users informed through in-context feedback and is built on Firebase Core with Cloud Messaging included in the stack for future push delivery.</p>
+      <ul style="margin-top:8px; display:grid; gap:10px;">
+        <li>✓ Toasts &amp; dialogs for every action result</li>
+        <li>✓ Session &amp; authentication alerts</li>
+        <li>✓ Connectivity feedback before downloads</li>
+        <li>✓ Dedicated notification settings screen</li>
+        <li>✓ Firebase Cloud Messaging dependency integrated</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ANALYTICS / REPORTING ===================== -->
+<section class="section section--deep" id="analytics">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">Reporting &amp; insight</div>
+      <h2>The numbers your team needs, at a glance</h2>
+      <p>Zad HR turns daily activity into clear, personal records for employees and actionable queues for HR.</p>
+    </div>
+    <div class="stats-band">
+      <div class="stat" data-reveal><div class="num" data-count="8">0</div><div class="lbl">HR modules in one app</div></div>
+      <div class="stat" data-reveal data-delay="1"><div class="num" data-count="4">0</div><div class="lbl">Leave/loan approval stages</div></div>
+      <div class="stat" data-reveal data-delay="2"><div class="num" data-count="100" data-suffix="%">0</div><div class="lbl">Location-verified check-ins</div></div>
+      <div class="stat" data-reveal data-delay="3"><div class="num" data-count="2">0</div><div class="lbl">Native platforms shipped</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== VIDEO SHOWCASE ===================== -->
+<section class="section section--deep" id="demo">
+  <div class="container video-show">
+    <div class="video-frame" data-reveal>
+      <div class="video-frame__notch"></div>
+      <video id="demoVideo" muted loop playsinline preload="none"
+             poster="assets/video/zad-app-poster.jpg">
+        <source src="assets/video/zad-app-demo.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+      <button class="video-frame__play" id="demoPlay" aria-label="Play demo video">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+      <span class="video-frame__badge"><span class="mute-dot"></span> Silent preview · tap for sound</span>
+    </div>
+    <div class="video-show__meta" data-reveal data-delay="1">
+      <div class="eyebrow">See it in action</div>
+      <h2>Watch Zad HR work — start to finish</h2>
+      <p>A real screen recording of the app: signing in to a company workspace, checking in on location, requesting leave, viewing a payslip and more — the full employee experience in under a minute.</p>
+      <div class="chips">
+        <span class="vchip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Real app footage</span>
+        <span class="vchip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Geofenced check-in</span>
+        <span class="vchip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Leaves &amp; payslips</span>
+        <span class="vchip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Arabic &amp; English</span>
+      </div>
+      <div class="hero__actions" style="margin-top:26px;">
+        <a href="#contact" class="btn btn--primary">Request a Demo →</a>
+        <a href="#gallery" class="btn btn--ghost">Browse screenshots</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">Screenshots</div>
+      <h2>See the real product</h2>
+      <p>Actual screens from the Zad HR mobile app. Click any screen to open the lightbox.</p>
+    </div>
+    <div class="gallery-filters" data-reveal>
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="attendance">Attendance</button>
+      <button class="filter-btn" data-filter="leaves">Leaves</button>
+      <button class="filter-btn" data-filter="payroll">Payroll</button>
+      <button class="filter-btn" data-filter="loan">Loans</button>
+      <button class="filter-btn" data-filter="complaints">Complaints</button>
+      <button class="filter-btn" data-filter="profile">Profile</button>
+    </div>
+    <div class="gallery" data-reveal>
+      <figure class="shot" data-cat="attendance"><img src="assets/screenshots/attendance-1.jpg" alt="Attendance screen" loading="lazy" /><figcaption class="shot__cap">Attendance</figcaption></figure>
+      <figure class="shot" data-cat="attendance"><img src="assets/screenshots/attendance-2.jpg" alt="Attendance screen" loading="lazy" /><figcaption class="shot__cap">Attendance</figcaption></figure>
+      <figure class="shot" data-cat="attendance"><img src="assets/screenshots/attendance-3.jpg" alt="Attendance screen" loading="lazy" /><figcaption class="shot__cap">Attendance</figcaption></figure>
+      <figure class="shot" data-cat="attendance"><img src="assets/screenshots/attendance-4.jpg" alt="Attendance screen" loading="lazy" /><figcaption class="shot__cap">Attendance</figcaption></figure>
+      <figure class="shot" data-cat="attendance"><img src="assets/screenshots/attendance-5.jpg" alt="Attendance screen" loading="lazy" /><figcaption class="shot__cap">Attendance</figcaption></figure>
+      <figure class="shot" data-cat="attendance"><img src="assets/screenshots/attendance-6.jpg" alt="Attendance screen" loading="lazy" /><figcaption class="shot__cap">Attendance</figcaption></figure>
+      <figure class="shot" data-cat="complaints"><img src="assets/screenshots/complaints-1.jpg" alt="Complaints screen" loading="lazy" /><figcaption class="shot__cap">Complaints</figcaption></figure>
+      <figure class="shot" data-cat="complaints"><img src="assets/screenshots/complaints-2.jpg" alt="Complaints screen" loading="lazy" /><figcaption class="shot__cap">Complaints</figcaption></figure>
+      <figure class="shot" data-cat="complaints"><img src="assets/screenshots/complaints-3.jpg" alt="Complaints screen" loading="lazy" /><figcaption class="shot__cap">Complaints</figcaption></figure>
+      <figure class="shot" data-cat="complaints"><img src="assets/screenshots/complaints-4.jpg" alt="Complaints screen" loading="lazy" /><figcaption class="shot__cap">Complaints</figcaption></figure>
+      <figure class="shot" data-cat="complaints"><img src="assets/screenshots/complaints-5.jpg" alt="Complaints screen" loading="lazy" /><figcaption class="shot__cap">Complaints</figcaption></figure>
+      <figure class="shot" data-cat="profile"><img src="assets/screenshots/info-1.jpg" alt="Help & Info screen" loading="lazy" /><figcaption class="shot__cap">Help & Info</figcaption></figure>
+      <figure class="shot" data-cat="profile"><img src="assets/screenshots/info-2.jpg" alt="Help & Info screen" loading="lazy" /><figcaption class="shot__cap">Help & Info</figcaption></figure>
+      <figure class="shot" data-cat="profile"><img src="assets/screenshots/info-3.jpg" alt="Help & Info screen" loading="lazy" /><figcaption class="shot__cap">Help & Info</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-1.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-10.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-11.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-12.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-13.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-14.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-15.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-16.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-2.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-3.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-4.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-5.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-6.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-7.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-8.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="leaves"><img src="assets/screenshots/leaves-9.jpg" alt="Leaves screen" loading="lazy" /><figcaption class="shot__cap">Leaves</figcaption></figure>
+      <figure class="shot" data-cat="loan"><img src="assets/screenshots/loan-1.jpg" alt="Loans screen" loading="lazy" /><figcaption class="shot__cap">Loans</figcaption></figure>
+      <figure class="shot" data-cat="loan"><img src="assets/screenshots/loan-2.jpg" alt="Loans screen" loading="lazy" /><figcaption class="shot__cap">Loans</figcaption></figure>
+      <figure class="shot" data-cat="loan"><img src="assets/screenshots/loan-3.jpg" alt="Loans screen" loading="lazy" /><figcaption class="shot__cap">Loans</figcaption></figure>
+      <figure class="shot" data-cat="loan"><img src="assets/screenshots/loan-4.jpg" alt="Loans screen" loading="lazy" /><figcaption class="shot__cap">Loans</figcaption></figure>
+      <figure class="shot" data-cat="loan"><img src="assets/screenshots/loan-5.jpg" alt="Loans screen" loading="lazy" /><figcaption class="shot__cap">Loans</figcaption></figure>
+      <figure class="shot" data-cat="payroll"><img src="assets/screenshots/payroll-1.jpg" alt="Payroll screen" loading="lazy" /><figcaption class="shot__cap">Payroll</figcaption></figure>
+      <figure class="shot" data-cat="payroll"><img src="assets/screenshots/payroll-2.jpg" alt="Payroll screen" loading="lazy" /><figcaption class="shot__cap">Payroll</figcaption></figure>
+      <figure class="shot" data-cat="payroll"><img src="assets/screenshots/payroll-3.jpg" alt="Payroll screen" loading="lazy" /><figcaption class="shot__cap">Payroll</figcaption></figure>
+      <figure class="shot" data-cat="payroll"><img src="assets/screenshots/payroll-4.jpg" alt="Payroll screen" loading="lazy" /><figcaption class="shot__cap">Payroll</figcaption></figure>
+      <figure class="shot" data-cat="payroll"><img src="assets/screenshots/payroll-5.jpg" alt="Payroll screen" loading="lazy" /><figcaption class="shot__cap">Payroll</figcaption></figure>
+      <figure class="shot" data-cat="payroll"><img src="assets/screenshots/payroll-6.jpg" alt="Payroll screen" loading="lazy" /><figcaption class="shot__cap">Payroll</figcaption></figure>
+      <figure class="shot" data-cat="payroll"><img src="assets/screenshots/payroll-7.jpg" alt="Payroll screen" loading="lazy" /><figcaption class="shot__cap">Payroll</figcaption></figure>
+      <figure class="shot" data-cat="profile"><img src="assets/screenshots/profile-1.jpg" alt="Profile screen" loading="lazy" /><figcaption class="shot__cap">Profile</figcaption></figure>
+      <figure class="shot" data-cat="profile"><img src="assets/screenshots/profile-2.jpg" alt="Profile screen" loading="lazy" /><figcaption class="shot__cap">Profile</figcaption></figure>
+      <figure class="shot" data-cat="attendance"><img src="assets/screenshots/report-1.jpg" alt="Report screen" loading="lazy" /><figcaption class="shot__cap">Report</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ADMIN DASHBOARD ===================== -->
+<section class="section section--alt" id="admin">
+  <div class="container dash">
+    <div data-reveal>
+      <div class="eyebrow">Admin &amp; HR</div>
+      <h2>An approvals command center</h2>
+      <p>Administrators get dedicated hubs to clear leave and loan queues, respond to complaints, and review full leave-flow history — all from the same mobile app.</p>
+      <div class="why__list" style="margin-top:20px;">
+        <div class="why__item"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><div><h4>Clear the queue</h4><p>Approve or refuse requests with a reason, moving items through each approval stage.</p></div></div>
+        <div class="why__item"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><div><h4>Searchable history</h4><p>Paginated, debounced search across the full leave-flow history for auditing.</p></div></div>
+        <div class="why__item"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><div><h4>Own the conversation</h4><p>Reply to complaints, mark them reviewed, and keep employees updated.</p></div></div>
+      </div>
+    </div>
+    <div class="dash__panel" data-reveal data-delay="2">
+      <div class="dash__bar"><span class="d" style="background:#ff5f57"></span><span class="d" style="background:#febc2e"></span><span class="d" style="background:#28c840"></span><span style="margin-left:10px;font-size:13px;color:var(--muted);font-weight:600;">Approvals Hub</span></div>
+      <div class="dash__body">
+        <div class="dash__kpis">
+          <div class="kpi"><div class="k-num" data-count="12">0</div><div class="k-lbl">Pending leaves</div></div>
+          <div class="kpi"><div class="k-num" data-count="5">0</div><div class="k-lbl">Loan requests</div></div>
+          <div class="kpi"><div class="k-num" data-count="3">0</div><div class="k-lbl">Open complaints</div></div>
+        </div>
+        <div class="dash__rows">
+          <div class="d-row"><span class="who">Annual leave · 3 days</span><span class="pill pill--wait">1st approval</span></div>
+          <div class="d-row"><span class="who">Loan request · type A</span><span class="pill pill--ok">Approved</span></div>
+          <div class="d-row"><span class="who">Sick leave · 1 day</span><span class="pill pill--ok">HR approved</span></div>
+          <div class="d-row"><span class="who">Complaint · facilities</span><span class="pill pill--wait">In review</span></div>
+          <div class="d-row"><span class="who">Compensatory · 4 hours</span><span class="pill pill--no">Refused</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MOBILE APP ===================== -->
+<section class="section" id="mobile">
+  <div class="container mobile-show">
+    <div class="mobile-show__phones" data-reveal>
+      <div class="phone"><div class="phone__notch"></div><img src="assets/screenshots/leaves-1.jpg" alt="Leave request screen" loading="lazy" /></div>
+      <div class="phone"><div class="phone__notch"></div><img src="assets/screenshots/loan-1.jpg" alt="Loan request screen" loading="lazy" /></div>
+    </div>
+    <div data-reveal data-delay="1">
+      <div class="eyebrow">Mobile application</div>
+      <h2>One Flutter codebase, native on both platforms</h2>
+      <p>Zad HR is built with Flutter and ships to Android and iOS from a single codebase — with adaptive layouts that scale from phones to tablets.</p>
+      <div class="why__list" style="margin-top:20px;">
+        <div class="why__item"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><div><h4>Android &amp; iOS</h4><p>Native builds configured for both stores from the same source.</p></div></div>
+        <div class="why__item"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><div><h4>Responsive by design</h4><p>ScreenUtil plus custom helpers adapt every screen to device size.</p></div></div>
+        <div class="why__item"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><div><h4>Offline-aware</h4><p>Local caching of attendance times and connectivity checks before heavy downloads.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="section section--alt" id="faq">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">FAQ</div>
+      <h2>Questions, answered</h2>
+    </div>
+    <div class="faq" data-reveal>
+      <div class="faq-item"><div class="faq-q">Is Zad HR multi-company? <span class="plus">+</span></div><div class="faq-a"><p>Yes. It's multi-tenant — each company runs on its own isolated Odoo backend, and data and modules never cross tenants.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Which platforms are supported? <span class="plus">+</span></div><div class="faq-a"><p>Android and iOS, built from a single Flutter codebase with responsive layouts for phones and tablets.</p></div></div>
+      <div class="faq-item"><div class="faq-q">How does attendance stay honest? <span class="plus">+</span></div><div class="faq-a"><p>Check-in and check-out are validated against configured company geofences using device location, so records reflect real presence on site.</p></div></div>
+      <div class="faq-item"><div class="faq-q">Does it support Arabic? <span class="plus">+</span></div><div class="faq-a"><p>Fully. Arabic and English are both first-class, with correct right-to-left layout and locale-aware date and number formatting.</p></div></div>
+      <div class="faq-item"><div class="faq-q">How are approvals handled? <span class="plus">+</span></div><div class="faq-a"><p>Leaves and loans move through multiple approval stages (first approver, second approver, HR). Authorization is enforced on the server.</p></div></div>
+      <div class="faq-item"><div class="faq-q">What happens to my session security? <span class="plus">+</span></div><div class="faq-a"><p>Sessions are re-validated against the server on launch, and the app forces a safe logout on any authentication failure, with per-user state reset.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PRICING ===================== -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">Pricing</div>
+      <h2>Simple plans that scale with you</h2>
+      <p>Indicative packaging — final pricing is tailored per deployment. Contact us for a quote.</p>
+    </div>
+    <div class="pricing">
+      <div class="price-card" data-reveal>
+        <h3>Starter</h3>
+        <div class="price">$—<small>/mo</small></div>
+        <div class="price-note">Small teams · core HR</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Geofenced attendance</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Leave management</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Payslip access</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Arabic &amp; English</li>
+        </ul>
+        <a href="#contact" class="btn btn--outline">Get a quote</a>
+      </div>
+      <div class="price-card price-card--featured" data-reveal data-delay="1">
+        <h3>Business</h3>
+        <div class="price">$—<small>/mo</small></div>
+        <div class="price-note">Growing companies · full workflow</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Everything in Starter</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Multi-stage approvals</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Loans &amp; complaints modules</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> HR approvals hub</li>
+        </ul>
+        <a href="#contact" class="btn btn--primary">Get a quote</a>
+      </div>
+      <div class="price-card" data-reveal data-delay="2">
+        <h3>Enterprise</h3>
+        <div class="price">Custom</div>
+        <div class="price-note">Multi-branch · tailored deployment</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Everything in Business</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Dedicated tenant &amp; hosting</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Custom Odoo integrations</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Priority support &amp; SLAs</li>
+        </ul>
+        <a href="#contact" class="btn btn--outline">Talk to sales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT / CTA ===================== -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="cta" data-reveal>
+      <div class="eyebrow" style="justify-content:center;">Get started</div>
+      <h2>Bring modern HR to your team</h2>
+      <p>See Zad HR in action with your own workflow. Request a demo and we'll set up a guided walkthrough.</p>
+      <div class="cta__actions">
+        <a href="mailto:admin@zadsolutions.com" class="btn btn--primary">Email us →</a>
+        <a href="#features" class="btn btn--ghost">Explore features</a>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card"><div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg></div><h4>Email</h4><a href="mailto:admin@zadsolutions.com">admin@zadsolutions.com</a></div>
+        <div class="contact-card"><div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div><h4>Zad Solutions</h4><p>Enterprise HR software</p></div>
+        <div class="contact-card"><div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div><h4>Platforms</h4><p>Android &amp; iOS</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div>
+        <div class="brand"><img src="assets/images/app-icon.jpg" alt="Zad HR" class="brand__logo" /><span>Zad HR</span></div>
+        <p style="max-width:320px;">A bilingual, multi-tenant HR platform for attendance, leaves, payroll, loans and complaints — built with Flutter.</p>
+      </div>
+      <div><h5>Product</h5><ul>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#roles">User types</a></li>
+        <li><a href="#gallery">Screenshots</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul></div>
+      <div><h5>Platform</h5><ul>
+        <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#tech">Technology</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#localization">Localization</a></li>
+      </ul></div>
+      <div><h5>Company</h5><ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="mailto:admin@zadsolutions.com">Contact</a></li>
+        
+      </ul></div>
+    </div>
+    <div class="footer__bottom">
+      <div>© <span id="year">2026</span> Zad Solutions. All rights reserved.</div>
+      <div class="footer__social">
+        <a href="mailto:admin@zadsolutions.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg></a>
+        <a href="#home" aria-label="Website"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 010 20 15 15 0 010-20"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== LIGHTBOX ===================== -->
+<div class="lightbox" role="dialog" aria-modal="true">
+  <button class="lightbox__close" aria-label="Close">✕</button>
+  <button class="lightbox__nav prev" aria-label="Previous">‹</button>
+  <img class="lightbox__img" src="" alt="" />
+  <button class="lightbox__nav next" aria-label="Next">›</button>
+  <div class="lightbox__count"></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
